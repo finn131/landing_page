@@ -139,7 +139,7 @@ export default function Web3Landing() {
                 ease: "linear",
               }}
             >
-              Agency.
+              Agency
             </motion.span>
           </motion.h1>
           <motion.p 
@@ -335,7 +335,7 @@ export default function Web3Landing() {
             { num: "5M+", label: "Customer", icon: "👥" },
             { num: "450M+", label: "Coverage", icon: "🌍" },
             { num: "22%", label: "Earning", icon: "📈" },
-            { num: "8.03%", label: "Interest", icon: "💎" },
+            { num: "10.95%", label: "Interest", icon: "💎" },
           ].map((stat, i) => (
             <motion.div
               key={i}
